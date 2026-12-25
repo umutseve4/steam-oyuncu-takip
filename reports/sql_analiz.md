@@ -1,6 +1,6 @@
 # 🔎 SQL Analizi
 
-_Otomatik üretildi: 25.12.2026 05:22 UTC · sorgular: [`queries.sql`](../queries.sql)_
+_Otomatik üretildi: 25.12.2026 13:23 UTC · sorgular: [`queries.sql`](../queries.sql)_
 
 ## 1. Her oyunun en kalabalık olduğu saat (UTC, ortalamaya göre)
 
@@ -8,7 +8,7 @@ _Otomatik üretildi: 25.12.2026 05:22 UTC · sorgular: [`queries.sql`](../querie
 |---|---|---|---|---|
 | Rainbow Six Siege | 20:00 | 23:00 | 74,665 | 11 |
 | Watch Dogs 2 | 15:00 | 18:00 | 4,509 | 6 |
-| Titanfall 2 | 13:00 | 16:00 | 2,082 | 7 |
+| Titanfall 2 | 13:00 | 16:00 | 2,159 | 8 |
 | Star Wars Battlefront II | 17:00 | 20:00 | 1,635 | 14 |
 | Watch Dogs | 15:00 | 18:00 | 1,493 | 6 |
 
@@ -16,7 +16,7 @@ _Otomatik üretildi: 25.12.2026 05:22 UTC · sorgular: [`queries.sql`](../querie
 
 | oyun | gun | gunluk_ort | degisim_yuzde |
 |---|---|---|---|
-| Rainbow Six Siege | 2026-12-25 | 61,527 | -4.6 |
+| Rainbow Six Siege | 2026-12-25 | 54,071 | -16.1 |
 | Rainbow Six Siege | 2026-12-24 | 64,482 | -4.9 |
 | Rainbow Six Siege | 2026-12-23 | 67,822 | 11.3 |
 | Rainbow Six Siege | 2026-12-22 | 60,928 | -3.6 |
@@ -71,6 +71,11 @@ _Otomatik üretildi: 25.12.2026 05:22 UTC · sorgular: [`queries.sql`](../querie
 
 | zaman_utc | oyun | oyuncu | sira |
 |---|---|---|---|
+| 2026-12-25T13:23:33+00:00 | Rainbow Six Siege | 46,614 | 1 |
+| 2026-12-25T13:23:33+00:00 | Titanfall 2 | 2,699 | 2 |
+| 2026-12-25T13:23:33+00:00 | Watch Dogs 2 | 2,100 | 3 |
+| 2026-12-25T13:23:33+00:00 | Star Wars Battlefront II | 1,516 | 4 |
+| 2026-12-25T13:23:33+00:00 | Watch Dogs | 640 | 5 |
 | 2026-12-25T05:20:30+00:00 | Rainbow Six Siege | 61,527 | 1 |
 | 2026-12-25T05:20:30+00:00 | Titanfall 2 | 1,739 | 2 |
 | 2026-12-25T05:20:30+00:00 | Star Wars Battlefront II | 1,266 | 3 |
@@ -91,60 +96,55 @@ _Otomatik üretildi: 25.12.2026 05:22 UTC · sorgular: [`queries.sql`](../querie
 | 2026-12-24T11:15:37+00:00 | Watch Dogs 2 | 1,517 | 3 |
 | 2026-12-24T11:15:37+00:00 | Star Wars Battlefront II | 1,234 | 4 |
 | 2026-12-24T11:15:37+00:00 | Watch Dogs | 466 | 5 |
-| 2026-12-24T03:03:30+00:00 | Rainbow Six Siege | 84,063 | 1 |
-| 2026-12-24T03:03:30+00:00 | Star Wars Battlefront II | 1,853 | 2 |
-| 2026-12-24T03:03:30+00:00 | Titanfall 2 | 1,428 | 3 |
-| 2026-12-24T03:03:30+00:00 | Watch Dogs 2 | 882 | 4 |
-| 2026-12-24T03:03:30+00:00 | Watch Dogs | 408 | 5 |
 
 ## 4. Oynaklık: hangi oyunun oyuncu sayısı en çok dalgalanıyor? (max-min / ortalama)
 
 | oyun | min | max | ort | dalga_yuzde |
 |---|---|---|---|---|
-| Watch Dogs 2 | 682 | 8,619 | 2,082 | 381.1 |
-| Watch Dogs | 0 | 2,131 | 765 | 278.5 |
-| Titanfall 2 | 628 | 3,082 | 1,311 | 187.2 |
-| Star Wars Battlefront II | 398 | 2,437 | 1,107 | 184.2 |
-| Rainbow Six Siege | 23,921 | 92,550 | 56,852 | 120.7 |
+| Watch Dogs 2 | 682 | 8,619 | 2,083 | 381.1 |
+| Watch Dogs | 0 | 2,131 | 765 | 278.6 |
+| Titanfall 2 | 628 | 3,082 | 1,316 | 186.5 |
+| Star Wars Battlefront II | 398 | 2,437 | 1,108 | 184 |
+| Rainbow Six Siege | 23,921 | 92,550 | 56,817 | 120.8 |
 
 ## 5. Hafta içi vs hafta sonu ortalaması
 
 | oyun | hafta_sonu | hafta_ici |
 |---|---|---|
-| Rainbow Six Siege | 64,123 | 53,309 |
-| Star Wars Battlefront II | 1,326 | 1,000 |
-| Titanfall 2 | 1,616 | 1,162 |
+| Rainbow Six Siege | 64,123 | 53,276 |
+| Star Wars Battlefront II | 1,326 | 1,003 |
+| Titanfall 2 | 1,616 | 1,170 |
 | Watch Dogs | 905 | 697 |
-| Watch Dogs 2 | 2,496 | 1,881 |
+| Watch Dogs 2 | 2,496 | 1,882 |
 
 ## 6. Mağaza verisi: fiyat, indirim, yorum puanı + anlık oyuncu (JOIN)
 
 | oyun | anlik_oyuncu | fiyat | para_birimi | indirim_yuzde | toplam_yorum | olumlu_yuzde | steam_puani |
 |---|---|---|---|---|---|---|---|
-| Rainbow Six Siege | 61,527 | 0 | FREE | 0 | – | – | – |
-| Titanfall 2 | 1,739 | 4.49 | USD | 85 | – | – | – |
-| Star Wars Battlefront II | 1,266 | 3.99 | USD | 90 | – | – | – |
-| Watch Dogs 2 | 1,067 | 5.99 | USD | 85 | – | – | – |
-| Watch Dogs | 402 | 3.99 | USD | 75 | – | – | – |
+| Rainbow Six Siege | 46,614 | 0 | FREE | 0 | – | – | – |
+| Titanfall 2 | 2,699 | 4.49 | USD | 85 | – | – | – |
+| Watch Dogs 2 | 2,100 | 5.99 | USD | 85 | – | – | – |
+| Star Wars Battlefront II | 1,516 | 3.99 | USD | 90 | – | – | – |
+| Watch Dogs | 640 | 3.99 | USD | 75 | – | – | – |
 
 ## 7. İndirim etkisi: indirimli günlerde oyuncu sayısı artıyor mu? (JOIN + koşullu AVG)
 
 | oyun | indirimli_gun | normal_gun | max_indirim_yuzde | ort_indirimli | ort_normal | fark_yuzde |
 |---|---|---|---|---|---|---|
-| Titanfall 2 | 26 | 56 | 85 | 1,712 | 1,156 | 48.1 |
-| Watch Dogs 2 | 26 | 56 | 95 | 2,387 | 1,815 | 31.5 |
-| Star Wars Battlefront II | 26 | 56 | 90 | 1,210 | 1,022 | 18.4 |
-| Watch Dogs | 26 | 56 | 90 | 791 | 688 | 15 |
-| Rainbow Six Siege | 0 | 82 | 0 | – | 55,182 | – |
+| Titanfall 2 | 26 | 56 | 85 | 1,731 | 1,156 | 49.7 |
+| Watch Dogs 2 | 26 | 56 | 95 | 2,406 | 1,815 | 32.6 |
+| Star Wars Battlefront II | 26 | 56 | 90 | 1,215 | 1,022 | 18.9 |
+| Watch Dogs | 26 | 56 | 90 | 796 | 688 | 15.7 |
+| Rainbow Six Siege | 0 | 82 | 0 | – | 55,091 | – |
 
 ## 8. İndirim × oyuncu sayısı korelasyonu (Pearson r, Python)
 
 | oyun | gun_sayisi | pearson_r | yorum |
 |---|---|---|---|
 | Rainbow Six Siege | 82 | – | hesaplanamadı (indirim hiç değişmedi) |
-| Star Wars Battlefront II | 82 | +0.372 | zayıf pozitif |
-| Titanfall 2 | 82 | +0.633 | güçlü pozitif |
-| Watch Dogs | 82 | +0.198 | çok zayıf pozitif |
-| Watch Dogs 2 | 82 | +0.290 | zayıf pozitif |
+| Star Wars Battlefront II | 82 | +0.379 | zayıf pozitif |
+| Titanfall 2 | 82 | +0.640 | güçlü pozitif |
+| Watch Dogs | 82 | +0.205 | zayıf pozitif |
+| Watch Dogs 2 | 82 | +0.300 | zayıf pozitif |
 
 > r ≈ +1: indirim arttıkça oyuncu artıyor · r ≈ 0: ilişki yok · r ≈ −1: ters ilişki. Korelasyon nedensellik değildir; birkaç günlük veriyle sonuç güvenilir olmaz.
